@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICDM 2029 — IEEE International Conference on Data Mining | Osaka, Japan</title>
+    <meta name="description"
+        content="ICDM 2029, the IEEE International Conference on Data Mining, will be held in Osaka, Japan. Conference dates to be announced.">
+    <meta name="keywords" content="ICDM 2029, Data Mining, IEEE, Conference, Osaka, Japan">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ============================================================
+         Header
+         The brand mark is pure CSS type — no logo file is referenced
+         anywhere on this site. When an official ICDM 2029 logo is
+         cleared for use, replace the two <span>s inside <a class="brand">
+         with a single <img class="brand-logo" src="assets/img/logo.png" alt="ICDM 2029, Osaka, Japan">
+         and add a .brand-logo{height:60px} rule; no other change is needed.
+         ============================================================ -->
+    <header class="header">
+        <div class="header-container">
+            <a class="brand" href="index.html">
+                <span class="brand-title">ICDM<span class="brand-year"> 2029</span></span>
+                <span class="brand-sub">Osaka, Japan</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+
+                    <li>
+                        <a href="committee.html">Committee</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="committee.html#steering">Steering Committee</a></li>
+                            <li><a href="committee.html#organizing">Organizing Committee</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Pages below are not built yet. Remove class="is-tba"
+                         and the <span class="tba-tag"> once each page exists. -->
+                    <li class="is-tba"><a href="#">Important Dates<span class="tba-tag">TBA</span></a></li>
+                    <li class="is-tba"><a href="#">Calls<span class="tba-tag">TBA</span></a></li>
+                    <li class="is-tba"><a href="#">Awards<span class="tba-tag">TBA</span></a></li>
+                    <li class="is-tba"><a href="#">Sponsors<span class="tba-tag">TBA</span></a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================================================
+         Hero
+         Currently a single gradient slide with a decorative Osaka
+         skyline. To use real photography, duplicate the .hero-slide
+         block, add class="has-photo" and
+         style="background-image:url(assets/img/osaka-1.jpg)".
+         The carousel controls and autoplay switch on by themselves
+         as soon as a second slide is present.
+         ============================================================ -->
+    <section class="hero" aria-label="ICDM 2029 introduction">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active">
+                <!-- Decorative Osaka skyline: Osaka Castle, Tsutenkaku,
+                     Umeda Sky Building, Abeno Harukas, and a ferris wheel.
+                     Inline SVG so the site needs no image assets at all. -->
+                <svg class="hero-skyline" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice"
+                    aria-hidden="true" focusable="false">
+                    <!-- faint data-network motif in the sky -->
+                    <g stroke="#ffffff" stroke-width="0.7" opacity="0.16" fill="none">
+                        <path d="M96,44 L188,22 L268,58 L188,22 L142,80 L96,44 L142,80 L268,58" />
+                        <path d="M1132,36 L1218,66 L1306,28 L1218,66 L1252,104 L1306,28" />
+                    </g>
+                    <g fill="#ffffff" opacity="0.34">
+                        <circle cx="96" cy="44" r="2.6" />
+                        <circle cx="188" cy="22" r="2.6" />
+                        <circle cx="268" cy="58" r="2.6" />
+                        <circle cx="142" cy="80" r="2.6" />
+                        <circle cx="1132" cy="36" r="2.6" />
+                        <circle cx="1218" cy="66" r="2.6" />
+                        <circle cx="1306" cy="28" r="2.6" />
+                        <circle cx="1252" cy="104" r="2.6" />
+                    </g>
+
+                    <!-- back layer: generic city blocks -->
+                    <path opacity="0.10" fill="#ffffff"
+                        d="M0,220 L0,175 L40,175 L40,150 L85,150 L85,182 L130,182 L130,160 L175,160 L175,140 L215,140
+                           L215,172 L260,172 L260,155 L305,155 L305,185 L350,185 L350,165 L395,165 L395,145 L440,145
+                           L440,178 L490,178 L490,158 L535,158 L535,180 L580,180 L580,150 L625,150 L625,170 L670,170
+                           L670,142 L715,142 L715,175 L760,175 L760,155 L805,155 L805,182 L850,182 L850,160 L895,160
+                           L895,138 L940,138 L940,172 L985,172 L985,150 L1030,150 L1030,178 L1075,178 L1075,158
+                           L1120,158 L1120,180 L1165,180 L1165,148 L1210,148 L1210,170 L1255,170 L1255,152 L1300,152
+                           L1300,182 L1345,182 L1345,162 L1390,162 L1390,175 L1440,175 L1440,220 Z" />
+
+                    <!-- front layer: Osaka landmarks -->
+                    <g fill="#ffffff" opacity="0.20">
+                        <!-- Osaka Castle -->
+                        <rect x="132" y="198" width="136" height="22" />
+                        <rect x="154" y="180" width="92" height="18" />
+                        <path d="M146,180 L254,180 L242,170 L158,170 Z" />
+                        <rect x="166" y="156" width="68" height="14" />
+                        <path d="M158,156 L242,156 L230,147 L170,147 Z" />
+                        <rect x="178" y="134" width="44" height="13" />
+                        <path d="M170,134 L230,134 L218,126 L182,126 Z" />
+                        <path d="M182,126 L200,108 L218,126 Z" />
+                        <rect x="198.6" y="99" width="2.8" height="9" />
+
+                        <!-- Tsutenkaku tower -->
+                        <path d="M396,220 L412,170 L428,170 L444,220 Z" />
+                        <rect x="412" y="120" width="16" height="50" />
+                        <rect x="405" y="106" width="30" height="14" />
+                        <rect x="414" y="92" width="12" height="14" />
+                        <rect x="418.8" y="58" width="2.4" height="34" />
+
+                        <!-- Umeda Sky Building (twin towers + ring slab) -->
+                        <rect x="728" y="112" width="28" height="108" />
+                        <rect x="786" y="112" width="28" height="108" />
+                        <path fill-rule="evenodd"
+                            d="M728,94 H814 V116 H728 Z M771,105 m-13,0 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0" />
+
+                        <!-- Abeno Harukas -->
+                        <rect x="985" y="86" width="70" height="134" />
+                        <rect x="997" y="62" width="46" height="24" />
+
+                        <!-- Ferris wheel -->
+                        <circle cx="1252" cy="164" r="33" fill="none" stroke="#ffffff" stroke-width="3" />
+                        <circle cx="1252" cy="164" r="4" />
+                        <path d="M1252,164 L1236,220 M1252,164 L1268,220" stroke="#ffffff" stroke-width="3" />
+                    </g>
+                </svg>
+
+                <div class="hero-content">
+                    <p class="hero-eyebrow">IEEE International Conference on Data Mining</p>
+                    <h1 class="hero-title">ICDM 2029</h1>
+                    <p class="hero-subtitle">The world&rsquo;s premier research conference in data mining</p>
+                    <p class="hero-meta">
+                        <span class="hero-date">Dates: <span class="tba">To be announced</span></span>
+                        <span class="sep" aria-hidden="true">&middot;</span>
+                        <span class="hero-location">Osaka, Japan</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-controls" hidden>
+            <button class="hero-prev" type="button" aria-label="Previous slide">&lsaquo;</button>
+            <div class="hero-indicators"></div>
+            <button class="hero-next" type="button" aria-label="Next slide">&rsaquo;</button>
+        </div>
+    </section>
+
+    <!-- At a glance -->
+    <section class="glance" aria-label="Conference at a glance">
+        <div class="container">
+            <div class="glance-grid">
+                <div class="glance-item">
+                    <span class="glance-label">Dates</span>
+                    <span class="glance-value"><span class="tba">To be announced</span></span>
+                </div>
+                <div class="glance-item">
+                    <span class="glance-label">Location</span>
+                    <span class="glance-value">Osaka, Japan</span>
+                </div>
+                <div class="glance-item">
+                    <span class="glance-label">Venue</span>
+                    <span class="glance-value"><span class="tba">To be announced</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main id="main">
+        <!-- Welcome -->
+        <section class="welcome-section">
+            <div class="container">
+                <h2 class="section-title">Welcome to ICDM 2029</h2>
+                <div class="welcome-content">
+                    <p>The IEEE International Conference on Data Mining (ICDM) has established itself as the
+                        world&rsquo;s premier research conference in data mining. It provides an international forum for
+                        sharing original research results, as well as for exchanging and disseminating innovative and
+                        practical development experiences. The conference covers all aspects of data mining, including
+                        algorithms, software, systems, and applications.</p>
+                    <p>ICDM draws researchers, application developers, and practitioners from a wide range of data
+                        mining-related areas, such as big data, deep learning, pattern recognition, statistical and
+                        machine learning, databases, data warehousing, data visualization, knowledge-based systems,
+                        high-performance computing, and large models. By promoting novel, high-quality research findings
+                        and innovative solutions to challenging data mining problems, the conference seeks to advance
+                        the state of the art in data mining.</p>
+                    <p>ICDM 2029 will be held in <strong>Osaka, Japan</strong>. We look forward to welcoming the global
+                        data mining community to the Kansai region.</p>
+                </div>
+
+                <div class="callout">
+                    <div class="callout-left">
+                        <span class="badge">Coming soon</span>
+                        <strong>Calls for papers</strong> &mdash; the research track, workshops, tutorials, and the
+                        remaining calls for ICDM 2029 are being prepared. Submission deadlines will be published on this
+                        site as soon as they are confirmed.
+                    </div>
+                    <div class="callout-right">
+                        <span class="callout-note">Deadlines: TBA</span>
+                        <span class="btn is-disabled">Calls not yet open</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Topics of interest -->
+        <section class="topics-section">
+            <div class="container">
+                <h2 class="section-title">Topics of Interest</h2>
+                <p class="section-intro">Topics of interest include, but are not limited to:</p>
+                <div class="topics-grid">
+                    <div class="topic-item">
+                        <h3>Foundations &amp; Theories</h3>
+                        <p>Foundations, algorithms, models, and theory of data mining, including big data mining.</p>
+                    </div>
+                    <div class="topic-item">
+                        <h3>ML/DL &amp; Statistical Methods</h3>
+                        <p>Machine learning, deep learning, and statistical methods for big data.</p>
+                    </div>
+                    <div class="topic-item">
+                        <h3>Heterogeneous Data Mining</h3>
+                        <p>Mining heterogeneous data sources, including text, semi-structured, spatio-temporal,
+                            streaming, graph, web, and multimedia data.</p>
+                    </div>
+                    <div class="topic-item">
+                        <h3>Systems &amp; Platforms</h3>
+                        <p>Data mining systems and platforms for analyzing big data, including methods for parallel and
+                            distributed data mining, federated learning, and their efficiency, scalability, security,
+                            and privacy.</p>
+                    </div>
+                    <div class="topic-item">
+                        <h3>Modeling, Visualization &amp; Recommendation</h3>
+                        <p>Data mining for modeling, visualization, personalization, and recommendation.</p>
+                    </div>
+                    <div class="topic-item">
+                        <h3>CPS &amp; Time-Evolving Networks</h3>
+                        <p>Data mining for cyber-physical systems and complex, time-evolving networks.</p>
+                    </div>
+                    <div class="topic-item">
+                        <h3>Large Models &amp; LLM-Driven Mining</h3>
+                        <p>Data mining with large language models and other foundation models.</p>
+                    </div>
+                    <div class="topic-item">
+                        <h3>Novel Applications</h3>
+                        <p>Novel applications of data mining in data science, including analysis in the social sciences,
+                            physical sciences, engineering, life sciences, climate science, web, marketing, finance,
+                            precision medicine, health informatics, and other domains.</p>
+                    </div>
+                </div>
+                <p class="section-intro" style="margin-top: 26px; margin-bottom: 0;">We particularly encourage
+                    submissions in emerging topics of high importance, such as ethical data analytics, automated data
+                    analytics, data-driven reasoning, interpretable modeling, modeling with evolving environments,
+                    multi-modal data mining, and heterogeneous data integration and mining.</p>
+            </div>
+        </section>
+
+        <!-- Host city -->
+        <section class="hostcity-section">
+            <div class="container">
+                <h2 class="section-title">Host City &mdash; Osaka</h2>
+
+                <div class="hostcity-intro">
+                    <p>Osaka sits at the heart of Japan&rsquo;s Kansai region and anchors one of the country&rsquo;s
+                        largest metropolitan areas. It is a city of contrasts: the stone ramparts of Osaka Castle and
+                        the ancient halls of Shitenn&#333;-ji stand a short train ride from the neon canals of
+                        D&#333;tonbori and the glass towers of Umeda. Long known as the &ldquo;nation&rsquo;s
+                        kitchen,&rdquo; Osaka is celebrated for a food culture that is generous, informal, and best
+                        explored on foot.</p>
+                    <p>Osaka is also a major research hub, home to Osaka University, Osaka Metropolitan University, and
+                        neighbouring institutions across Kyoto, Nara, and Kobe &mdash; all within roughly an hour by
+                        rail. Kansai International Airport connects the city directly to destinations across Asia,
+                        Europe, North America, and Oceania, and the Shinkansen network places Tokyo about two and a half
+                        hours away.</p>
+                    <p>We thank you for your interest in ICDM 2029 and look forward to seeing you in Osaka.</p>
+                </div>
+
+                <div class="hostcity-highlights">
+                    <div class="hostcity-card">
+                        <h3>Getting there</h3>
+                        <p>Kansai International Airport (KIX) offers direct long-haul and regional service, with a
+                            direct rail link into central Osaka. Osaka Itami (ITM) handles most domestic flights.</p>
+                    </div>
+                    <div class="hostcity-card">
+                        <h3>Getting around</h3>
+                        <p>A dense subway, JR, and private-rail network covers the city and the wider Kansai region;
+                            most venues and hotels are within walking distance of a station.</p>
+                    </div>
+                    <div class="hostcity-card">
+                        <h3>Beyond the city</h3>
+                        <p>Kyoto, Nara, Kobe, and Himeji are each under an hour away, making Osaka a natural base for
+                            excursions before or after the conference.</p>
+                    </div>
+                </div>
+
+                <!-- Media slot: swap .media-placeholder for a <video> or <img> once
+                     Osaka footage/photography is available and cleared for use. -->
+                <div class="media-slot is-placeholder">
+                    <div class="media-placeholder">
+                        <strong>Host city film &mdash; coming soon</strong>
+                        <span>A short introduction to Osaka will be published here once the footage has been
+                            produced and cleared for use.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- News + dates -->
+        <section class="news-section">
+            <div class="container">
+                <h2 class="section-title">News &amp; Updates</h2>
+                <div class="content-layout">
+                    <div class="main-column">
+                        <ul class="news-list">
+                            <!-- Template for a new entry — copy, fill in, and put newest first:
+                            <li class="news-item">
+                                <div class="news-date">YYYY-MM-DD</div>
+                                <div class="news-body">
+                                    <h3 class="news-title">Headline</h3>
+                                    <p>One or two sentences of detail.</p>
+                                </div>
+                            </li>
+                            -->
+                            <li class="news-item">
+                                <div class="news-date">2026-08-08</div>
+                                <div class="news-body">
+                                    <h3 class="news-title">Preliminary website online</h3>
+                                    <p>The initial ICDM 2029 website is now available. Conference dates, venue,
+                                        committee rosters, calls for papers, and award information will be added here as
+                                        they are confirmed.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <aside class="sidebar-column">
+                        <div class="sidebar-box">
+                            <h3 class="box-title">Important Dates</h3>
+                            <ul class="dates-list">
+                                <li>
+                                    <span class="date-label">Main conference paper submission</span>
+                                    <span class="date-value tba">To be announced</span>
+                                </li>
+                                <li>
+                                    <span class="date-label">Author notification</span>
+                                    <span class="date-value tba">To be announced</span>
+                                </li>
+                                <li>
+                                    <span class="date-label">Workshop paper submission</span>
+                                    <span class="date-value tba">To be announced</span>
+                                </li>
+                                <li>
+                                    <span class="date-label">Conference</span>
+                                    <span class="date-value tba">To be announced</span>
+                                </li>
+                            </ul>
+                            <p class="sidebar-note">All deadlines will be stated at 11:59 PM AOE (Anywhere on Earth).</p>
+                        </div>
+
+                        <div class="sidebar-box">
+                            <h3 class="box-title">Contact</h3>
+                            <p class="contact-lines">
+                                General enquiries:<br>
+                                <span class="tba">Email address to be announced</span>
+                            </p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <span class="brand-title">ICDM<span class="brand-year"> 2029</span></span>
+                    <span class="brand-sub">Osaka, Japan</span>
+                    <p class="footer-tagline">IEEE International Conference on Data Mining &mdash; the world&rsquo;s
+                        premier research conference in data mining.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h2>Quick Links</h2>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="committee.html">Committee</a></li>
+                        <li><span class="is-tba">Important Dates &mdash; TBA</span></li>
+                        <li><span class="is-tba">Calls &mdash; TBA</span></li>
+                        <li><span class="is-tba">Awards &mdash; TBA</span></li>
+                        <li><span class="is-tba">Sponsors &mdash; TBA</span></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h2>Contact</h2>
+                    <p>Conference email: to be announced.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; ICDM 2029 Organizing Committee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
