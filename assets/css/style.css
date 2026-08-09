@@ -1148,6 +1148,41 @@ a {
     margin-bottom: 6px;
 }
 
+/* Names link to the member's personal homepage where one exists.
+   Kept visually identical to an unlinked name until hover, so the roster
+   doesn't read as a wall of blue links. */
+.member-name a {
+    color: inherit;
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.25s ease;
+}
+
+.member-item:hover .member-name a,
+.member-name a:hover,
+.member-name a:focus-visible {
+    background-size: 100% 1px;
+}
+
+/* Small outbound arrow, hidden from screen readers */
+.member-name a::after {
+    content: "\2197";
+    display: inline-block;
+    margin-left: 5px;
+    font-size: 0.72em;
+    font-weight: 400;
+    color: var(--ink-faint);
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.member-item:hover .member-name a::after {
+    transform: translate(1px, -1px);
+    color: var(--navy-light);
+}
+
 .member-role {
     font-size: 13px;
     font-style: italic;
