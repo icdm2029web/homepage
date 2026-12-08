@@ -1,4 +1,4 @@
-# ICDM 2029 — Osaka, Japan
+# ICDM 2029 — Japan
 
 Static website for ICDM 2029. Plain HTML, CSS, and vanilla JS — no build step, no
 framework, no CMS. Open `index.html` in a browser, or serve the folder:
@@ -26,7 +26,7 @@ ICDM_2029/
 ## Current state
 
 No logo image is used anywhere. The brand mark is pure CSS type (`.brand`), and the
-hero uses a CSS gradient plus an inline-SVG Osaka skyline — the only images on the
+hero uses a CSS gradient plus an inline-SVG skyline — the only images on the
 site are the committee headshots.
 
 Everything not yet known is explicitly marked "To be announced" rather than filled
@@ -41,7 +41,6 @@ with a guess:
 | Organizing Committee | 10 roles listed; 2 slots still TBA (see below) |
 | Important Dates page | Not built — nav item marked TBA |
 | Calls / Awards / Sponsors pages | Not built — nav items marked TBA |
-| Host city film | Placeholder panel |
 
 ### Committee slots still open
 
@@ -130,18 +129,14 @@ focus so nobody lands on a 404. To activate one: delete the class and the span, 
 point `href` at the new page. Update both HTML files plus the footer link list.
 
 ### Hero photography
-The hero is one gradient slide. To use real Osaka photos, duplicate the
+The hero is one gradient slide. To use real photos, duplicate the
 `.hero-slide` div, add `class="has-photo"` and
-`style="background-image:url(assets/img/osaka-1.jpg)"`. The carousel arrows,
+`style="background-image:url(assets/img/hero-1.jpg)"`. The carousel arrows,
 indicator dots, and autoplay switch on automatically once a second slide exists —
 no JS change needed.
 
-### Host city film
-Replace the `.media-placeholder` div inside `.media-slot` with a `<video>` or
-`<img>`, and remove the `is-placeholder` class so the slot returns to 16:9.
-
 > Note on media weight: the ICDM 2026 site shipped a **469 MB** host-city MP4, which
-> is most of its 515 MB total. If a film is produced for 2029, host it on a video
+> is most of its 515 MB total. If video is added for 2029, host it on a video
 > platform and embed it, or compress it hard — don't commit a file that size.
 
 ### Rebranding / colours
